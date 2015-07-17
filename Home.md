@@ -1,0 +1,3 @@
+Welcome to the ontouml-lightweight-editor wiki!
+
+We are currently working on improving its contents. Please visit us again soon...

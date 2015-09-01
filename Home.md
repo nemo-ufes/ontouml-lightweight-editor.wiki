@@ -8,11 +8,8 @@ To run it, simply double-click on the jar file, or type **_java -jar oled-\<vers
 
 ### Lastest Version:
 
-**oled-1.0.07.jar** ~49MB - Updated: May 19 2015
-
+**[oled-2.0.0.jar](https://github.com/nemo-ufes/ontouml-lightweight-editor/releases/download/v2.0.0/oled-v2.0.0.jar)** ~49MB - Updated: September 01 2015 - 
+[Download here!](https://github.com/nemo-ufes/ontouml-lightweight-editor/releases/download/v2.0.0/oled-v2.0.0.jar)
 
 **Previous Versions:**
-* **oled-1.0.06.jar** ~49MB - Updated: Fev 02 2015
-* **oled-1.0.05.jar** ~49MB - Updated: Dec 19 2014
-* **oled-1.0.04.jar** ~49MB - Updated: Dec 08 2014
-* **oled-1.0.03.jar** ~49MB - Updated: Nov 27 2014
+* **oled-1.0.07.jar** ~49MB - Updated: Fev 02 2015
